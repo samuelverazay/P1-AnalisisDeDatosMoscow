@@ -1,0 +1,54 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:              price_rub   R-squared:                       0.915
+Model:                            OLS   Adj. R-squared:                  0.915
+Method:                 Least Squares   F-statistic:                 1.539e+04
+Date:                Wed, 14 Oct 2026   Prob (F-statistic):               0.00
+Time:                        17:50:51   Log-Likelihood:                 11869.
+No. Observations:               40000   AIC:                        -2.368e+04
+Df Residuals:                   39971   BIC:                        -2.343e+04
+Df Model:                          28                                         
+Covariance Type:            nonrobust                                         
+==============================================================================================
+                                 coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------------
+const                         15.7788      0.016   1008.424      0.000      15.748      15.809
+total_area                     0.0148    5.2e-05    283.554      0.000       0.015       0.015
+floor                          0.0009      0.000      5.337      0.000       0.001       0.001
+ceiling_height                 0.0430      0.005      8.817      0.000       0.033       0.053
+has_balcony                    0.0291      0.002     14.032      0.000       0.025       0.033
+metro_distance_min            -0.0015   4.51e-05    -33.815      0.000      -0.002      -0.001
+to_center_km                  -0.0207      0.000    -89.866      0.000      -0.021      -0.020
+cbr_key_rate_pct               0.0175      0.000    110.981      0.000       0.017       0.018
+station_age                    0.0002   4.28e-05      5.342      0.000       0.000       0.000
+building_age                8.508e-06    9.1e-05      0.094      0.925      -0.000       0.000
+okrug_NAO                     -0.8130      0.006   -132.972      0.000      -0.825      -0.801
+okrug_SAO                     -0.6045      0.004   -134.611      0.000      -0.613      -0.596
+okrug_SVAO                    -0.6797      0.004   -152.959      0.000      -0.688      -0.671
+okrug_SZAO                    -0.3893      0.005    -74.027      0.000      -0.400      -0.379
+okrug_TAO                     -0.6556      0.010    -66.614      0.000      -0.675      -0.636
+okrug_VAO                     -0.7210      0.004   -160.950      0.000      -0.730      -0.712
+okrug_YuAO                    -0.6971      0.005   -151.849      0.000      -0.706      -0.688
+okrug_YuZAO                   -0.3939      0.005    -81.761      0.000      -0.403      -0.384
+okrug_ZAO                     -0.3521      0.005    -73.195      0.000      -0.362      -0.343
+okrug_ZelAO                   -0.6077      0.012    -48.993      0.000      -0.632      -0.583
+building_type_khrushchev      -0.2117      0.003    -61.554      0.000      -0.218      -0.205
+building_type_modern_panel    -0.0471      0.004    -11.329      0.000      -0.055      -0.039
+building_type_monolith         0.0468      0.004     11.273      0.000       0.039       0.055
+building_type_panel           -0.1312      0.003    -44.933      0.000      -0.137      -0.125
+building_type_stalin           0.1349      0.006     24.396      0.000       0.124       0.146
+renovation_designer            0.3128      0.003     98.086      0.000       0.307       0.319
+renovation_euro                0.1491      0.002     68.649      0.000       0.145       0.153
+renovation_no_renovation      -0.1104      0.002    -44.825      0.000      -0.115      -0.106
+metro_distance_type_walk       0.2108      0.003     80.595      0.000       0.206       0.216
+==============================================================================
+Omnibus:                        9.724   Durbin-Watson:                   1.998
+Prob(Omnibus):                  0.008   Jarque-Bera (JB):               10.093
+Skew:                          -0.020   Prob(JB):                      0.00643
+Kurtosis:                       3.067   Cond. No.                     2.25e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 2.25e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

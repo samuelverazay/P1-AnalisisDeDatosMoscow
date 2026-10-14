@@ -1,0 +1,57 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:              price_rub   R-squared:                       1.000
+Model:                            OLS   Adj. R-squared:                  1.000
+Method:                 Least Squares   F-statistic:                 6.572e+08
+Date:                Wed, 14 Oct 2026   Prob (F-statistic):               0.00
+Time:                        13:56:04   Log-Likelihood:             2.2404e+05
+No. Observations:               40000   AIC:                        -4.480e+05
+Df Residuals:                   39970   BIC:                        -4.478e+05
+Df Model:                          29                                         
+Covariance Type:            nonrobust                                         
+==============================================================================================
+                                 coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------------
+const                         -0.2507   3.21e+07  -7.81e-09      1.000   -6.29e+07    6.29e+07
+total_area                  4.417e-16   4.49e-07   9.84e-10      1.000    -8.8e-07     8.8e-07
+floor                       8.452e-16   8.09e-07   1.04e-09      1.000   -1.59e-06    1.59e-06
+ceiling_height             -1.711e-14   2.43e-05  -7.04e-10      1.000   -4.76e-05    4.76e-05
+has_balcony                -3.553e-15   1.03e-05  -3.43e-10      1.000   -2.03e-05    2.03e-05
+metro_distance_min          1.686e-17   2.27e-07   7.41e-11      1.000   -4.46e-07    4.46e-07
+to_center_km                2.789e-16   1.25e-06   2.22e-10      1.000   -2.46e-06    2.46e-06
+mortgage_rate_at_listing       0.0504   6.42e+06   7.85e-09      1.000   -1.26e+07    1.26e+07
+cbr_key_rate_pct              -0.1011   1.28e+07  -7.87e-09      1.000   -2.52e+07    2.52e+07
+avg_mortgage_rate_pct          0.0505   6.42e+06   7.86e-09      1.000   -1.26e+07    1.26e+07
+station_age                -7.362e-17   2.13e-07  -3.46e-10      1.000   -4.17e-07    4.17e-07
+building_age               -1.325e-16   4.52e-07  -2.93e-10      1.000   -8.86e-07    8.86e-07
+log_price                      1.0000   2.49e-05   4.02e+04      0.000       1.000       1.000
+okrug_NAO                  -2.415e-15   3.65e-05  -6.62e-11      1.000   -7.15e-05    7.15e-05
+okrug_SAO                  -9.021e-16   2.69e-05  -3.35e-11      1.000   -5.27e-05    5.27e-05
+okrug_SVAO                 -1.846e-15   2.78e-05  -6.64e-11      1.000   -5.45e-05    5.45e-05
+okrug_SZAO                  8.327e-16   2.79e-05   2.99e-11      1.000   -5.46e-05    5.46e-05
+okrug_TAO                  -8.327e-16   5.16e-05  -1.61e-11      1.000      -0.000       0.000
+okrug_VAO                  -9.437e-16   2.86e-05   -3.3e-11      1.000    -5.6e-05     5.6e-05
+okrug_YuAO                 -6.523e-16   2.87e-05  -2.28e-11      1.000   -5.62e-05    5.62e-05
+okrug_YuZAO                -3.296e-16   2.59e-05  -1.27e-11      1.000   -5.07e-05    5.07e-05
+okrug_ZAO                   7.702e-16   2.55e-05   3.02e-11      1.000   -4.99e-05    4.99e-05
+okrug_ZelAO                 1.044e-15   6.35e-05   1.65e-11      1.000      -0.000       0.000
+building_type_khrushchev    1.041e-15   1.79e-05   5.82e-11      1.000   -3.51e-05    3.51e-05
+building_type_modern_panel  3.469e-16   2.07e-05   1.68e-11      1.000   -4.06e-05    4.06e-05
+building_type_monolith     -4.302e-16   2.07e-05  -2.08e-11      1.000   -4.05e-05    4.05e-05
+building_type_panel        -1.594e-15   1.49e-05  -1.07e-10      1.000   -2.92e-05    2.92e-05
+building_type_stalin       -8.604e-16   2.77e-05  -3.11e-11      1.000   -5.43e-05    5.43e-05
+renovation_designer          -3.4e-16   1.77e-05  -1.93e-11      1.000   -3.46e-05    3.46e-05
+renovation_euro             3.157e-16   1.14e-05   2.77e-11      1.000   -2.24e-05    2.24e-05
+renovation_no_renovation    -1.18e-16   1.26e-05   -9.4e-12      1.000   -2.46e-05    2.46e-05
+metro_distance_type_walk   -1.448e-15    1.4e-05  -1.03e-10      1.000   -2.75e-05    2.75e-05
+==============================================================================
+Omnibus:                   587461.470   Durbin-Watson:                   1.883
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             3296.117
+Skew:                           0.177   Prob(JB):                         0.00
+Kurtosis:                       1.639   Cond. No.                     1.05e+16
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The smallest eigenvalue is 5.34e-24. This might indicate that there are
+strong multicollinearity problems or that the design matrix is singular.

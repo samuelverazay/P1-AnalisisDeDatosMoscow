@@ -1,0 +1,20 @@
+artifact_path: mlflow-artifacts:/1/models/m-9f6a4b81f68641d9a7f492c2249f9197/artifacts
+flavors:
+  python_function:
+    data: model.statsmodels
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.statsmodels
+    python_version: 3.14.8
+  statsmodels:
+    code: null
+    data: model.statsmodels
+    statsmodels_version: 0.15.0
+mlflow_version: 3.17.1
+model_id: m-9f6a4b81f68641d9a7f492c2249f9197
+model_size_bytes: 3747459
+model_uuid: m-9f6a4b81f68641d9a7f492c2249f9197
+prompts: null
+run_id: 5d2113f75c2b4bf585d048cd6fdcb6f5
+utc_time_created: '2026-10-14 16:57:18.849308'

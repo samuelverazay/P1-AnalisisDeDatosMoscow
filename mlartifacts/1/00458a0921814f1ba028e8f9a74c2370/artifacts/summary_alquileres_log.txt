@@ -1,0 +1,53 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:       monthly_rent_rub   R-squared:                       0.894
+Model:                            OLS   Adj. R-squared:                  0.894
+Method:                 Least Squares   F-statistic:                     5171.
+Date:                Wed, 14 Oct 2026   Prob (F-statistic):               0.00
+Time:                        13:57:06   Log-Likelihood:                 5006.7
+No. Observations:               16000   AIC:                            -9959.
+Df Residuals:                   15973   BIC:                            -9752.
+Df Model:                          26                                         
+Covariance Type:            nonrobust                                         
+==============================================================================================
+                                 coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------------
+const                          2.5180      0.003    842.902      0.000       2.512       2.524
+total_area                     0.0177      0.000    161.656      0.000       0.018       0.018
+furnished                      0.0785      0.003     25.592      0.000       0.072       0.084
+pets_allowed                  -0.0243      0.003     -7.952      0.000      -0.030      -0.018
+metro_distance_min            -0.0009   2.08e-05    -41.959      0.000      -0.001      -0.001
+to_center_km                  -0.0128      0.000    -35.740      0.000      -0.013      -0.012
+cbr_key_rate_pct              -3.1420      0.004   -831.751      0.000      -3.149      -3.135
+avg_mortgage_rate_pct          3.1530      0.004    853.284      0.000       3.146       3.160
+station_age                    0.0002   6.72e-05      3.543      0.000       0.000       0.000
+building_age                2.093e-05      0.000      0.151      0.880      -0.000       0.000
+okrug_NAO                     -0.7644      0.009    -80.896      0.000      -0.783      -0.746
+okrug_SAO                     -0.6013      0.007    -86.269      0.000      -0.615      -0.588
+okrug_SVAO                    -0.6748      0.007    -98.118      0.000      -0.688      -0.661
+okrug_SZAO                    -0.3628      0.008    -44.887      0.000      -0.379      -0.347
+okrug_TAO                     -0.6848      0.015    -44.506      0.000      -0.715      -0.655
+okrug_VAO                     -0.6936      0.007    -99.812      0.000      -0.707      -0.680
+okrug_YuAO                    -0.6946      0.007    -98.478      0.000      -0.708      -0.681
+okrug_YuZAO                   -0.3759      0.007    -50.376      0.000      -0.391      -0.361
+okrug_ZAO                     -0.3511      0.007    -46.922      0.000      -0.366      -0.336
+okrug_ZelAO                   -0.5965      0.021    -28.945      0.000      -0.637      -0.556
+building_type_khrushchev      -0.2074      0.005    -39.420      0.000      -0.218      -0.197
+building_type_modern_panel    -0.0389      0.006     -6.020      0.000      -0.052      -0.026
+building_type_monolith         0.0549      0.006      8.660      0.000       0.042       0.067
+building_type_panel           -0.1215      0.004    -28.104      0.000      -0.130      -0.113
+building_type_stalin           0.1479      0.009     17.290      0.000       0.131       0.165
+renovation_designer            0.3202      0.005     65.388      0.000       0.311       0.330
+renovation_euro                0.1424      0.003     45.087      0.000       0.136       0.149
+renovation_no_renovation      -0.1080      0.005    -22.057      0.000      -0.118      -0.098
+==============================================================================
+Omnibus:                      203.603   Durbin-Watson:                   2.019
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              211.284
+Skew:                           0.281   Prob(JB):                     1.32e-46
+Kurtosis:                       2.996   Cond. No.                     1.35e+16
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The smallest eigenvalue is 4.88e-24. This might indicate that there are
+strong multicollinearity problems or that the design matrix is singular.
