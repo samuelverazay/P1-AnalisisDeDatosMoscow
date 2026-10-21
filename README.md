@@ -125,8 +125,8 @@ pip install pandas numpy scikit-learn matplotlib seaborn mlflow pyngrok
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/tu-usuario/analisis-inmobiliario-moscu.git
-   cd analisis-inmobiliario-moscu
+   git clone https://github.com/tu-usuario/P1-AnalisisDeDatosMoscow.git
+   cd P1-AnalisisDeDatosMoscow
    ```
 
 2. **Configurar el Token de ngrok:**
