@@ -77,7 +77,7 @@ El proyecto consolida 5 fuentes de datos:
    * Detección e imputación de 129 nulos en variables de variación mensual (`secondary_mom_change_pct`, `newbuild_mom_change_pct`).
    * Conversión de cadenas a tipos de datos temporales `year-month`.
 2. **Transformación de Datos:**
-   * Aplicación de **transformación logarítmica** ($\ln(\text{price})$) para reducir el sesgo positivo (*right-skewed*) causado por propiedades de ultra lujo.
+   * Aplicación de **transformación logarítmica** ($ln(price)$) para reducir el sesgo positivo (*right-skewed*) causado por propiedades de ultra lujo.
 3. **Feature Engineering:**
    * Cálculo de métricas de proporción (`living_area / total_area`).
    * Distancia espacial a estaciones de metro más cercanas y al centro de Moscú.
