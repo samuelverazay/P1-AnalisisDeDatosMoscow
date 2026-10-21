@@ -66,7 +66,7 @@ El proyecto consolida 5 fuentes de datos:
                └───────────────────────┘
 ```
 
-* **MLflow:** Registro centralizado de parámetros de entrenamiento, métricas de evaluación (R^2, RMSE, $MAE$) y conservación de artefactos.
+* **MLflow:** Registro centralizado de parámetros de entrenamiento, métricas de evaluación ($R^2$, $RMSE$, $MAE$) y conservación de artefactos.
 * **ngrok:** Creación de un túnel seguro HTTP/HTTPS para acceder a la UI de MLflow desde cualquier navegador remoto.
 
 ---
@@ -77,7 +77,7 @@ El proyecto consolida 5 fuentes de datos:
    * Detección e imputación de 129 nulos en variables de variación mensual (`secondary_mom_change_pct`, `newbuild_mom_change_pct`).
    * Conversión de cadenas a tipos de datos temporales `year-month`.
 2. **Transformación de Datos:**
-   * Aplicación de **transformación logarítmica** (ln(price)) para reducir el sesgo positivo (*right-skewed*) causado por propiedades de ultra lujo.
+   * Aplicación de **transformación logarítmica** ($\ln(\text{price})$) para reducir el sesgo positivo (*right-skewed*) causado por propiedades de ultra lujo.
 3. **Feature Engineering:**
    * Cálculo de métricas de proporción (`living_area / total_area`).
    * Distancia espacial a estaciones de metro más cercanas y al centro de Moscú.
@@ -108,8 +108,8 @@ Alquileres     [████████████░░░░░░░░░�
 ─────────────────────────────────────────────────────
 ```
 
-* **Ventas (Usados y Nuevos):** Registran los mayores coeficientes de determinación (R^2). Las variables físicas (superficie, ambientes, antigüedad) y de ubicación explican con gran precisión el valor de compra-venta.
-* **Alquileres:** Presentan un R^2 significativamente menor. Esto se debe a que la renta depende de factores cualitativos no capturados en los datasets estructurados (amoblado, estado de mantenimiento, equipamiento interno) y a una mayor volatilidad en la fijación informal de precios por parte de propietarios.
+* **Ventas (Usados y Nuevos):** Registran los mayores coeficientes de determinación ($R^2$). Las variables físicas (superficie, ambientes, antigüedad) y de ubicación explican con gran precisión el valor de compra-venta.
+* **Alquileres:** Presentan un $R^2$ significativamente menor. Esto se debe a que la renta depende de factores cualitativos no capturados en los datasets estructurados (amoblado, estado de mantenimiento, equipamiento interno) y a una mayor volatilidad en la fijación informal de precios por parte de propietarios.
 
 ---
 
