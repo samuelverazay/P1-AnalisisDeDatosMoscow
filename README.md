@@ -24,7 +24,7 @@ El proyecto integra múltiples fuentes de datos heterogéneas (propiedades usada
 6. [Resultados del Modelado](#-resultados-del-modelado)
 7. [Cómo Ejecutar el Proyecto](#-cómo-ejecutar-el-proyecto)
 8. [Autores](#-autores)
-9. [Conclusion Final](#-conclusion-final)
+9. [Conclusion Final](#conclusion-final)
 
 ---
 
@@ -164,7 +164,7 @@ Trabajo académico desarrollado por:
 ## Conclusion final
 
 ### Ventas Nuevas (Baseline)
-´´´
+```
                             OLS Regression Results                            
 ==============================================================================
 Dep. Variable:              price_rub   R-squared:                       0.837
@@ -225,13 +225,13 @@ Prob(Omnibus):                  0.000   Jarque-Bera (JB):            21850.859
 Skew:                           1.495   Prob(JB):                         0.00
 Kurtosis:                      11.544   Cond. No.                     1.00e+16
 ==============================================================================
-´´´
+```
 
 ![Valor real vs predicho - Residuos](image.png)
 
 ### Ventas Nuevas (Modelo definitivo)
 
-´´´
+```
                             OLS Regression Results                            
 ==============================================================================
 Dep. Variable:              price_rub   R-squared:                       0.933
@@ -272,7 +272,7 @@ Prob(Omnibus):                  0.320   Jarque-Bera (JB):                2.336
 Skew:                          -0.007   Prob(JB):                        0.311
 Kurtosis:                       3.093   Cond. No.                     3.93e+06
 ==============================================================================
-´´´
+```
 
 ![Valor real vs Predicho - Residuos](image-3.png)
 
@@ -282,7 +282,7 @@ Me quedo con esta especificación logarítmica porque resuelve drásticamente lo
 
 ### Alquileres (Baseline)
 
-´´´
+```
                             OLS Regression Results                            
 ==============================================================================
 Dep. Variable:       monthly_rent_rub   R-squared:                       0.787
@@ -335,13 +335,13 @@ Prob(Omnibus):                  0.000   Jarque-Bera (JB):            58409.965
 Skew:                           1.593   Prob(JB):                         0.00
 Kurtosis:                      11.801   Cond. No.                     1.17e+16
 ==============================================================================
-´´´
+```
 
 ![Valor real vs Predicho - Residuos](image-1.png)
 
 ### Alquileres (Modelo definitivo)
 
-´´´
+```
                             OLS Regression Results                            
 ==============================================================================
 Dep. Variable:       monthly_rent_rub   R-squared:                       0.894
@@ -389,7 +389,7 @@ Prob(Omnibus):                  0.000   Jarque-Bera (JB):              211.284
 Skew:                           0.281   Prob(JB):                     1.32e-46
 Kurtosis:                       2.996   Cond. No.                     4.39e+03
 ==============================================================================
-´´´
+```
 
 ![Valor real vs Predicho - Residuos](image-4.png)
 
@@ -399,7 +399,7 @@ Elijo esta especificación porque logra capturar la alta variabilidad del mercad
 
 ### Ventas Segunda Mano (Baseline)
 
-´´´
+```
                             OLS Regression Results                            
 ==============================================================================
 Dep. Variable:              price_rub   R-squared:                       0.810
@@ -454,13 +454,13 @@ Prob(Omnibus):                  0.000   Jarque-Bera (JB):           246143.440
 Skew:                           1.648   Prob(JB):                         0.00
 Kurtosis:                      14.697   Cond. No.                     1.05e+16
 ==============================================================================
-´´´
+```
 
 ![Valor real vs Predicho - Residuos](image-2.png)
 
 ### Ventas Segunda Mano (Modelo definitivo)
 
-´´´
+```
                             OLS Regression Results                            
 ==============================================================================
 Dep. Variable:              price_rub   R-squared:                       0.915
@@ -510,7 +510,7 @@ Prob(Omnibus):                  0.008   Jarque-Bera (JB):               10.093
 Skew:                          -0.020   Prob(JB):                      0.00643
 Kurtosis:                       3.067   Cond. No.                     2.25e+03
 ==============================================================================
-´´´
+```
 
 ![Valor real vs Predicho - Residuos](image-5.png)
 
