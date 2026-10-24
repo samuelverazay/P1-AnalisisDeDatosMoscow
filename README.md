@@ -8,7 +8,7 @@ El proyecto integra múltiples fuentes de datos heterogéneas (propiedades usada
 
 ## 📌 Instrucciones a tener en cuenta
 
-1. Descomentar los pasos #1 y #3
+1. Descomentar los pasos #1 y en caso de tener como S.O Linux descomentar tambien el #3 (de lo contrario debera levantar el servidor MLflow en una terminal)
 2. Verificar la correcta instalacion de ngrok e iniciacion del servidor de mlflow
 3. Verificar la instalacion y eliminar las librerias que no sean requeridas segun el entorno de ejecucion
 
@@ -145,10 +145,16 @@ pip install pandas numpy scikit-learn matplotlib seaborn mlflow pyngrok
    os.environ["NGROK_AUTHTOKEN"] = "TU_TOKEN_AQUI"
    ```
 
-3. **Ejecutar el Notebook:**
+3. **Levantar MLflow en un terminal (S.O ≠ Linux):**
+   En caso de tener otro S.O debera levantar el servidor de MLflow dentro de un terminal, en el caso de Windows es el siguiente:
+   ```
+   mlflow server --host 0.0.0.0 --port 5000 --allowed-hosts "localhost,localhost:5000,127.0.0.1,127.0.0.1:5000,claw-jolt-thank.ngrok-free.dev" --cors-allowed-origins "https://claw-jolt-thank.ngrok-free.dev"
+   ```
+
+4. **Ejecutar el Notebook:**
    Abre el archivo `.ipynb` en Jupyter Notebook, Google Colab o VS Code y ejecuta las celdas secuencialmente.
 
-4. **Acceder a MLflow UI:**
+5. **Acceder a MLflow UI:**
    Al ejecutar la celda de inicio de MLflow y ngrok, copia la URL pública generada (`https://xxxx.ngrok-free.app`) para visualizar el panel de tracking.
 
 ---
