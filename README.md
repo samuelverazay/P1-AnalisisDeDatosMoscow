@@ -163,7 +163,7 @@ Trabajo académico desarrollado por:
 
 ## Conclusion final
 
-### Ventas Nuevas (Baseline)
+### 1.0 Ventas Nuevas (Baseline)
 ```
                             OLS Regression Results                            
 ==============================================================================
@@ -229,7 +229,7 @@ Kurtosis:                      11.544   Cond. No.                     1.00e+16
 
 ![Valor real vs predicho - Residuos](image.png)
 
-### Ventas Nuevas (Modelo definitivo)
+### 1.1 Ventas Nuevas (Modelo definitivo)
 
 ```
                             OLS Regression Results                            
@@ -280,7 +280,7 @@ Kurtosis:                       3.093   Cond. No.                     3.93e+06
 Me quedo con esta especificación logarítmica porque resuelve drásticamente los problemas estructurales del modelo baseline. Mientras que el modelo en moneda real presentaba coeficientes desproporcionados (millones de rublos en el intercepto) y problemas severos de normalidad en los residuos, la transformación $\ln(Y)$ estabiliza la varianza y eleva el poder explicativo a un $R^2$ de $0.933$ (Adjusted $R^2$). Además, incorpora la segmentación de clases de desarrollos (complex_class_*) y respeta el sentido económico espacial: los errores se distribuyen de forma perfectamente homocedástica y el estadístico Durbin-Watson ($1.994$) descarta por completo la autocorrelación. Es un modelo potente, interpretable y estadísticamente blindado para el mercado de pozo/construcción nueva.
 
 
-### Alquileres (Baseline)
+### 2.0 Alquileres (Baseline)
 
 ```
                             OLS Regression Results                            
@@ -339,7 +339,7 @@ Kurtosis:                      11.801   Cond. No.                     1.17e+16
 
 ![Valor real vs Predicho - Residuos](image-1.png)
 
-### Alquileres (Modelo definitivo)
+### 2.1 Alquileres (Modelo definitivo)
 
 ```
                             OLS Regression Results                            
@@ -397,7 +397,7 @@ Kurtosis:                       2.996   Cond. No.                     4.39e+03
 Elijo esta especificación porque logra capturar la alta variabilidad del mercado locativo de Moscú sin perder parsimonia ni rigor econométrico. A diferencia del modelo inicial en rublos, la versión logarítmica reduce drásticamente el error de tasación y alcanza un $R^2$ de $0.894$. Lo que me hace "casarme" con este modelo es su capacidad de integrar variables cualitativas cruciales para la renta de corto plazo —como el amoblado (furnished) y las restricciones por mascotas (pets_allowed)— con $p$-valores altamente significativos, manteniendo un Durbin-Watson impecable ($2.019$) que valida la independencia de los residuos.
 
 
-### Ventas Segunda Mano (Baseline)
+### 3.0 Ventas Segunda Mano (Baseline)
 
 ```
                             OLS Regression Results                            
@@ -458,7 +458,7 @@ Kurtosis:                      14.697   Cond. No.                     1.05e+16
 
 ![Valor real vs Predicho - Residuos](image-2.png)
 
-### Ventas Segunda Mano (Modelo definitivo)
+### 3.1 Ventas Segunda Mano (Modelo definitivo)
 
 ```
                             OLS Regression Results                            
