@@ -530,18 +530,18 @@ Defiendo y elijo este modelo definitivo porque representa el equilibrio perfecto
 
 #### Conclusiones Clave del Tablero Comparativo
 
-* **Importancia de Variables ($\vert{}t\vert{}\text{-stat}$):**
-* En **Ventas (Usadas y Nuevas)**, la superficie total (`total_area`) y la ubicación por distrito/centro dictan fuertemente el valor de mercado.
+1. **Importancia de Variables ($\vert{}t\vert{}\text{-stat}$):**
+   * En **Ventas (Usadas y Nuevas)**, la superficie total (`total_area`) y la ubicación por distrito/centro dictan fuertemente el valor de mercado.
 
-* En **Alquileres**, las variables estéticas y de confort inmediato (como el tipo de remodelación `renovation_designer`) ganan un protagonismo crítico que el inquilino valora por sobre otros factores estructurales.
+   * En **Alquileres**, las variables estéticas y de confort inmediato (como el tipo de remodelación `renovation_designer`) ganan un protagonismo crítico que el inquilino valora por sobre otros factores estructurales.
 
-* **Validación de Errores y Homocedasticidad:**
-* Las densidades de residuos en escala logarítmica ($\ln$) demuestran que los tres modelos logran una distribución acampanada, simétrica y perfectamente homocedástica. Esto confirma que el error porcentual relativo es consistente y libre de sesgos en todo el rango de precios.
+2. **Validación de Errores y Homocedasticidad:**
+   * Las densidades de residuos en escala logarítmica ($\ln$) demuestran que los tres modelos logran una distribución acampanada, simétrica y perfectamente homocedástica. Esto confirma que el error porcentual relativo es consistente y libre de sesgos en todo el rango de precios.
 
-* **Desempeño Operativo y Precisión:**
-* **Explicabilidad ($R^2$):** Los modelos de compraventa lideran con un $R^2$ de **$0.880$**, mientras que alquileres se mantiene en un sólido **$0.846$**, reflejando la variabilidad natural del mercado de rentas.
+3. **Desempeño Operativo y Precisión:**
+   * **Explicabilidad ($R^2$):** Los modelos de compraventa lideran con un $R^2$ de **$0.880$**, mientras que alquileres se mantiene en un sólido **$0.846$**, reflejando la variabilidad natural del mercado de rentas.
 
-* **Error Relativo (MAPE):** El modelo de **Ventas Nuevas** demuestra la mayor precisión operativa general, registrando la mediana de error más baja con un **$10.7\%$**, seguido de cerca por Ventas Usadas ($11.9\%$) y Alquileres ($12.0\%$).
+   * **Error Relativo (MAPE):** El modelo de **Ventas Nuevas** demuestra la mayor precisión operativa general, registrando la mediana de error más baja con un **$10.7\%$**, seguido de cerca por Ventas Usadas ($11.9\%$) y Alquileres ($12.0\%$).
 
 ---
 
